@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Я учусь в УУНиТ</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+
+        :root{
+            --neon-blue:#0ff0fc;
+            --neon-purple:#8a2be2;
+            --neon-pink:#ff10f0;
+            --dark-bg:#0a0a1a;
+            --darker-bg:#050510;
+            --text:#ffffff;
+        }
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial,sans-serif;
+        }
+
+        body{
+            background:var(--dark-bg);
+            color:white;
+            overflow-x:hidden;
+        }
+
+        .grid-background{
+            position:fixed;
+            width:100%;
+            height:100%;
+            background:
+            linear-gradient(rgba(10,10,26,0.9), rgba(10,10,26,0.9)),
+            repeating-linear-gradient(
+                0deg,
+                transparent,
+                transparent 50px,
+                rgba(0,255,252,0.05) 50px,
+                rgba(0,255,252,0.05) 51px
+            ),
+            repeating-linear-gradient(
+                90deg,
+                transparent,
+                transparent 50px,
+                rgba(0,255,252,0.05) 50px,
+                rgba(0,255,252,0.05) 51px
+            );
+
+            z-index:-1;
+        }
+
+        .container{
+            width:90%;
+            max-width:1200px;
+            margin:auto;
+        }
+
+        header{
+            position:fixed;
+            width:100%;
+            top:0;
+            z-index:100;
+            background:rgba(5,5,16,0.9);
+            border-bottom:1px solid rgba(0,255,252,0.2);
+            padding:20px 0;
+        }
+
+        .header-content{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .logo{
+            font-size:30px;
+            font-weight:bold;
+            color:var(--neon-blue);
+        }
+
+        nav ul{
+            display:flex;
+            list-style:none;
+        }
+
+        nav li{
+            margin-left:25px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:var(--neon-blue);
+        }
+
+        .hero{
+            min-height:100vh;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+        }
+
+        .hero h1{
+            font-size:60px;
+            color:var(--neon-blue);
+            margin-bottom:20px;
+        }
+
+        .hero p{
+            font-size:24px;
+            margin-bottom:30px;
+        }
+
+        .btn{
+            display:inline-block;
+            padding:15px 30px;
+            border-radius:40px;
+            text-decoration:none;
+            color:white;
+            background:linear-gradient(
+                45deg,
+                var(--neon-blue),
+                var(--neon-purple)
+            );
+
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            transform:translateY(-5px);
+            box-shadow:0 0 20px rgba(0,255,252,0.6);
+        }
+
+        .section{
+            padding:100px 0;
+            text-align:center;
+        }
+
+        .section h2{
+            font-size:40px;
+            margin-bottom:20px;
+            color:var(--neon-pink);
+        }
+
+        .cards{
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            gap:25px;
+            margin-top:40px;
+        }
+
+        .card{
+            width:300px;
+            background:rgba(255,255,255,0.05);
+            border:1px solid rgba(0,255,252,0.2);
+            border-radius:15px;
+            padding:30px;
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+            box-shadow:0 0 20px rgba(0,255,252,0.3);
+        }
+
+        .card i{
+            font-size:50px;
+            margin-bottom:20px;
+            color:var(--neon-blue);
+        }
+
+        footer{
+            background:var(--darker-bg);
+            text-align:center;
+            padding:40px 0;
+            margin-top:50px;
+        }
+
+        .socials a{
+            color:white;
+            margin:0 10px;
+            font-size:25px;
+            transition:0.3s;
+        }
+
+        .socials a:hover{
+            color:var(--neon-blue);
+        }
+
+        @media(max-width:768px){
+
+            .header-content{
+                flex-direction:column;
+            }
+
+            nav ul{
+                margin-top:15px;
+            }
+
+            .hero h1{
+                font-size:40px;
+            }
+
+            .hero p{
+                font-size:18px;
+            }
+
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="grid-background"></div>
+
+<header>
+    <div class="container header-content">
+
+        <div class="logo">
+            Я учусь в УУНиТ
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#download">Скачать</a></li>
+                <li><a href="#team">Команда</a></li>
+                <li><a href="#features">Особенности</a></li>
+                <li><a href="map.html">Карта</a></li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+
+<section class="hero">
+
+    <div class="container">
+
+        <h1>Я УЧУСЬ В УУНИТ</h1>
+
+        <p>
+            Стратегическая игра о студенческой жизни
+        </p>
+
+        <a href="#download" class="btn">
+            Скачать игру
+        </a>
+
+    </div>
+
+</section>
+
+<section class="section" id="download">
+
+    <div class="container">
+
+        <h2>ЗАГРУЗКА</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <i class="fab fa-windows"></i>
+                <h3>Windows</h3>
+                <p>Версия 1.0</p>
+            </div>
+
+            <div class="card">
+                <i class="fab fa-apple"></i>
+                <h3>macOS</h3>
+                <p>Версия 1.0</p>
+            </div>
+
+            <div class="card">
+                <i class="fab fa-android"></i>
+                <h3>Android</h3>
+                <p>Версия 1.0</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section" id="team">
+
+    <div class="container">
+
+        <h2>КОМАНДА</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <i class="fas fa-user"></i>
+                <h3>Запольских Г.И.</h3>
+                <p>Project Manager</p>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-user"></i>
+                <h3>Исламов И.Ф.</h3>
+                <p>Team Lead</p>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-user"></i>
+                <h3>Огнев М.Е.</h3>
+                <p>Developer</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section" id="features">
+
+    <div class="container">
+
+        <h2>ОСОБЕННОСТИ</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <i class="fas fa-graduation-cap"></i>
+                <h3>Система обучения</h3>
+                <p>Игрок влияет на успеваемость персонажа</p>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-users"></i>
+                <h3>Персонажи</h3>
+                <p>Развитие отношений с другими студентами</p>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-code-branch"></i>
+                <h3>Разные концовки</h3>
+                <p>Ваш выбор влияет на финал игры</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <div class="container">
+
+        <div class="logo">
+            Я учусь в УУНиТ
+        </div>
+
+        <div class="socials">
+
+            <a href="#"><i class="fab fa-vk"></i></a>
+            <a href="#"><i class="fab fa-telegram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+
+        </div>
+
+        <p style="margin-top:20px;">
+            © 2026
+        </p>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
